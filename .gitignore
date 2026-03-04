@@ -2,6 +2,7 @@ target/
 *.class
 .DS_Store
 .idea/
+.vscode/
 *.iml
 *.swp
 *.swo
